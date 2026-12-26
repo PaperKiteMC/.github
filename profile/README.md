@@ -1,67 +1,91 @@
-![PaperKite](profile/assets/paperkite-header.png)
+ <div align="center">
 
-<div align="center">
+<img src="./assets/paperkite-header.png" width="100%" alt="PaperKite — Made for the fun of building." />
 
-# Welcome to PaperKite. 👋
+<br />
+
+# PaperKite
 
 **Made for the fun of building.**
 
-An independent collective creating things for Minecraft and beyond.
+An independent Minecraft development collective creating software, tools, and experiences driven by curiosity and creativity.
 
-[Explore our projects](https://github.com/PaperKiteMC?tab=repositories) · Open source · Built together
+[Explore Projects](https://github.com/PaperKiteMC?tab=repositories) · [Open Source](https://github.com/PaperKiteMC) · **Built Together**
 
 </div>
 
 ---
 
-## A little about us
+## About PaperKite
 
-PaperKite is an independent group of developers and creators brought together by a shared interest in making things.
+We believe building software should be an enjoyable experience.
 
-We experiment, write software, solve interesting problems, and build tools that make the Minecraft experience better.
+PaperKite is an independent collective of developers and creators united by a shared passion for experimentation, engineering, and making interesting things.
 
-Sometimes it's a new mod. Sometimes it's an ambitious client feature. Sometimes it's a small tool that makes another developer's life easier.
+Our work spans Minecraft development, developer tooling, software design, performance engineering, and experimental projects.
 
-Whatever we're working on, we believe the process should be just as enjoyable as the result.
+Some ideas become ambitious projects. Others become small utilities that solve a problem or make someone's workflow better.
 
-## What we're into
+Regardless of scale, every project starts with the same idea: **build something worth creating.**
 
-| | Area | What we build |
-|:---:|---|---|
-| 🎮 | **Minecraft** | Mods, clients, gameplay improvements, and experiments. |
-| ⚙️ | **Developer Tools** | Frameworks, libraries, APIs, and utilities. |
-| ✨ | **Design & Experience** | Thoughtful interfaces and polished software experiences. |
-| 🚀 | **Performance** | Optimization, profiling, and technical improvements. |
-| 🧪 | **Experiments** | Unusual ideas, prototypes, and projects just for fun. |
+## What We Build
 
-## Built in the open. ❤️
+| Area | Focus |
+|:---:|---|
+| 🎮 **Minecraft Development** | Mods, clients, gameplay enhancements, and experimental features. |
+| ⚙️ **Developer Tools** | Frameworks, libraries, APIs, and utilities for developers. |
+| ✨ **Design & Experience** | Thoughtful interfaces, intuitive workflows, and polished software. |
+| 🚀 **Performance Engineering** | Optimization, profiling, efficiency, and technical improvements. |
+| 🧪 **Experimental Projects** | Prototypes, unconventional ideas, and projects built out of curiosity. |
 
-Open source is an important part of PaperKite.
+## Our Philosophy
 
-We like the idea that someone can discover a project, look through its code, learn how it works, suggest an improvement, or even help build the next version.
+### Build with curiosity.
 
-We want to make that possible.
+Interesting ideas deserve room to grow. We encourage experimentation, creative problem-solving, and exploring approaches beyond the obvious.
 
-Our goal is to keep community projects open and approachable, welcome meaningful contributions, and give other developers room to experiment.
+### Make it meaningful.
 
-Not every idea has to become a product. Not every project has to be perfect. What matters is having the freedom to create, learn, and improve.
+Good software is about more than functionality. Performance, usability, maintainability, and attention to detail all matter.
 
-## Want to build with us?
+### Share what you create.
 
-There's more than one way to get involved.
+We believe development becomes more valuable when knowledge, ideas, and projects are shared with others.
 
-- **Explore:** Take a look through our [repositories](https://github.com/PaperKiteMC?tab=repositories).
-- **Contribute:** Read the contribution guidelines in a project's repository.
-- **Report:** Found a problem? Open an issue in the appropriate repository.
-- **Share:** Have an interesting idea? Start a conversation with us through the project's available discussion channels.
+### Enjoy the process.
 
-Whether you're an experienced developer or just getting started, curiosity is always welcome.
+Not every experiment needs to become a finished product. Sometimes the most rewarding part is learning something new along the way.
 
-## Stay curious. Keep building.
+## Open Source, Built Together
 
-PaperKite isn't about chasing numbers or releasing software just for the sake of it.
+Open source is an important part of what PaperKite stands for.
 
-It's about making interesting things, learning along the way, and sharing what we create.
+We want our projects to be accessible, understandable, and approachable for developers who want to explore, learn, contribute, or build upon existing work.
+
+There is always room for another perspective, a better implementation, or an interesting idea.
+
+**Here's how you can get involved:**
+
+- **Explore:** Browse our [repositories](https://github.com/PaperKiteMC?tab=repositories) and discover what we're building.
+- **Contribute:** Check the contribution guidelines in the project you're interested in.
+- **Report:** Found a bug or something that could be improved? Open an issue in the relevant repository.
+- **Discuss:** Share ideas, feedback, and suggestions through the available project discussions.
+
+Whether you're an experienced developer or just beginning your journey, curiosity is a good place to start.
+
+## Beyond the Code
+
+PaperKite is about creating an environment where ideas can turn into real projects.
+
+We're interested in the entire process: experimenting, designing, developing, refining, and sharing.
+
+We don't believe every project needs to chase numbers or follow trends. We would rather create something thoughtfully, learn from the process, and make it worth sharing.
+
+## Stay Curious. Keep Building.
+
+The best projects often begin with a simple idea and someone willing to explore it.
+
+We're here for the challenge, the creativity, the unexpected discoveries, and most importantly, the fun of building.
 
 <div align="center">
 
@@ -70,5 +94,7 @@ It's about making interesting things, learning along the way, and sharing what w
 **PaperKite**
 
 *Made for the fun of building.*
+
+[GitHub Organization](https://github.com/PaperKiteMC)
 
 </div>
