@@ -1,4 +1,4 @@
-![PaperKite](/profile/assets/paperkite-header.png)
+![PaperKite](profile/assets/paperkite-header.png)
 
 <div align="center">
 
